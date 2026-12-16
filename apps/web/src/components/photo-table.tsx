@@ -8,14 +8,14 @@ import {
 } from "@tanstack/react-table";
 import { useVirtualizer } from "@tanstack/react-virtual";
 import {
+  AtSign,
   BriefcaseBusiness,
+  Camera,
   Check,
-  Instagram,
   Link as LinkIcon,
   type LucideIcon,
   Newspaper,
   Star,
-  Twitter,
 } from "lucide-react";
 import { memo, type ReactNode, type RefObject, useEffect, useRef } from "react";
 import { BlurhashImage } from "~/components/blurhash-image";
@@ -160,8 +160,8 @@ const PLATFORM_LABELS: Record<SocialPlatform, string> = {
 };
 
 const PLATFORM_ICONS: Record<SocialPlatform, LucideIcon> = {
-  instagram: Instagram,
-  twitter: Twitter,
+  instagram: Camera,
+  twitter: AtSign,
   blog: Newspaper,
   portfolio: BriefcaseBusiness,
   other: LinkIcon,
