@@ -70,7 +70,7 @@ jobs:
           if [[ ! "$sanitized_branch" =~ ^[a-z] ]]; then
             sanitized_branch="b-${sanitized_branch}"
           fi
-          branch_alias="${sanitized_branch::40}"
+          branch_alias="$(printf '%s' "${sanitized_branch::40}" | sed -E 's/-+$//')"
 
           upload_version() {
             local alias="$1" label="$2"
