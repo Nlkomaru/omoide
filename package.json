@@ -18,11 +18,11 @@
     "env:sync": "node scripts/sync-dev-vars.mjs"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.8",
+    "@biomejs/biome": "^2.6.10",
     "@types/node": "^22.13.14",
-    "typescript": "^5.8.2",
-    "vite-plus": "1.8.0",
-    "vitest": "5.1.1"
+    "typescript": "^7.0.2",
+    "vite-plus": "1.10.0",
+    "vitest": "5.1.2"
   },
   "pnpm": {
     "onlyBuiltDependencies": [

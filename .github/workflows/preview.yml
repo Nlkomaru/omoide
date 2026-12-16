@@ -18,20 +18,21 @@ jobs:
     if: >-
       (github.event_name == 'pull_request'
         && github.event.pull_request.head.repo.full_name == github.repository
-        && github.actor != 'dependabot[bot]')
+        && github.actor != 'dependabot[bot]'
+        && github.event.pull_request.user.login != 'dependabot[bot]')
       || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     env:
       CF_SEND_TELEMETRY: "false"
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup pnpm
-        uses: pnpm/action-setup@v4
+        uses: pnpm/action-setup@v6
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: pnpm
@@ -70,7 +71,7 @@ jobs:
           if [[ ! "$sanitized_branch" =~ ^[a-z] ]]; then
             sanitized_branch="b-${sanitized_branch}"
           fi
-          branch_alias="${sanitized_branch::40}"
+          branch_alias="$(printf '%s' "${sanitized_branch::40}" | sed -E 's/-+$//')"
 
           upload_version() {
             local alias="$1" label="$2"
