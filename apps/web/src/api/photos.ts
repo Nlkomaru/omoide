@@ -133,10 +133,11 @@ photosRouter.post(
         if (thumbFile.type) thumbMime = thumbFile.type;
       }
     } else {
-      const body = await c.req.json().catch(() => null);
+      const body = await c.req.json<Record<string, unknown>>().catch(() => null);
       metadataRaw = body?.metadata ?? body;
-      if (typeof body?.jpegBase64 === "string") {
-        const binary = Uint8Array.from(atob(body.jpegBase64), (ch) => ch.charCodeAt(0));
+      const jpegBase64 = body?.jpegBase64;
+      if (typeof jpegBase64 === "string") {
+        const binary = Uint8Array.from(atob(jpegBase64), (ch) => ch.charCodeAt(0));
         jpegBytes = binary.buffer;
       }
     }
@@ -280,7 +281,7 @@ photosRouter.post(
         rawBytes = await rawFile.arrayBuffer();
       }
     } else {
-      const body = await c.req.json().catch(() => null);
+      const body = await c.req.json<Record<string, unknown>>().catch(() => null);
       metadataRaw = body?.metadata ?? body;
       requestPresignedPut = Boolean(body?.requestPresignedPut);
     }
@@ -409,7 +410,7 @@ photosRouter.post(
       }
       fileBytes = await file.arrayBuffer();
     } else {
-      const body = await c.req.json().catch(() => null);
+      const body = await c.req.json<Record<string, unknown>>().catch(() => null);
       metadataRaw = body?.metadata ?? body;
     }
 
