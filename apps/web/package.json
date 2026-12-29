@@ -35,7 +35,7 @@
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "drizzle-orm": "^0.45.0",
-    "hono": "^5.0.5",
+    "hono": "^5.0.6",
     "hono-openapi": "^1.7.0",
     "lucide-react": "^1.96.0",
     "react": "^19.2.0",
