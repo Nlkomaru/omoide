@@ -70,8 +70,8 @@ importers:
         specifier: ^5.3.2
         version: 5.3.2
       '@fontsource/poppins':
-        specifier: ^5.3.1
-        version: 5.3.1
+        specifier: ^6.0.0
+        version: 6.0.0
       '@hono/standard-validator':
         specifier: ^0.4.3
         version: 0.4.3(@standard-schema/spec@1.1.0)(hono@5.0.6)
@@ -1024,8 +1024,8 @@ packages:
   '@fontsource/noto-sans-jp@5.3.2':
     resolution: {integrity: sha512-u0L7ctzYPVNcNXSgnclPMaf/VTTmT5bE4FucRZFpQKnezCx9Q2HNFBgMGy6U6FfYkxdymu5WWstp3dxicyRsnA==}
 
-  '@fontsource/poppins@5.3.1':
-    resolution: {integrity: sha512-sH7ktN6Hs8VatX6SgvQCVDXk3HonZZNMPhjJT3PaY/4qhzDWKDcqydQG/550sqbjiSLrEqHTsr0EnAT+zcgq/A==}
+  '@fontsource/poppins@6.0.0':
+    resolution: {integrity: sha512-H1aENz9cCd0b5L5S/wFGo7/kyFzX0JpJ4jwjw3xpVstzbIKjnpgZ4oRmVx0ALn57+0OvrHq+0zf4e14ZiCO9TA==}
 
   '@hono/standard-validator@0.4.3':
     resolution: {integrity: sha512-JwGs2ScQ8sVurnvbw++wFdcH9uC/+P+cAeCf4UpBzov8eOUSi+HIFROT/drOfKm2q1y3mxpB0oLEwi7mTL5h+Q==}
@@ -4537,7 +4537,7 @@ snapshots:
 
   '@fontsource/noto-sans-jp@5.3.2': {}
 
-  '@fontsource/poppins@5.3.1': {}
+  '@fontsource/poppins@6.0.0': {}
 
   '@hono/standard-validator@0.4.3(@standard-schema/spec@1.1.0)(hono@5.0.6)':
     dependencies:
