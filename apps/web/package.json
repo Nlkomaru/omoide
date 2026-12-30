@@ -16,7 +16,7 @@
   "dependencies": {
     "@base-ui/react": "^1.10.0",
     "@better-auth/api-key": "^1.7.32",
-    "@fontsource/jetbrains-mono": "^6.0.0",
+    "@fontsource/jetbrains-mono": "^6.0.1",
     "@fontsource/noto-sans-jp": "^6.0.0",
     "@fontsource/poppins": "^6.0.0",
     "@hono/standard-validator": "^0.4.3",
